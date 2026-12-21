@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20168: Preparing Allied Health Students to End Homelessness, Interprofessional Supermodularity, and ED Diversion",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20168: Preparing Allied Health Students to End Homelessness (Rondon-Jackson et al., JSWE 2023)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "homelessness",
+    "social-work",
+    "interprofessional-education",
+    "hlth-20168"
+  ]
+}
