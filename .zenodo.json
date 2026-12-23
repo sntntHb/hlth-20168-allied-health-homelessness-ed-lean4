@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20168: Preparing Allied Health Students to End Homelessness, Interprofessional Supermodularity, and ED Diversion",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20168: Preparing Allied Health Students to End Homelessness (Rondon-Jackson et al., JSWE 2023)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20168: Preparing Allied Health Students to End Homelessness, Interprofessional Supermodularity, and ED Diversion",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20168</strong> (Renie Rondon-Jackson, Kai Medina-Martinez, Jacqueline D. Smith, Julie Cooper Altman, and Maria Gurrola, <em>Preparing Allied Health Students to Address Social Work's Grand Challenge to End Homelessness</em>, <em>Journal of Social Work Education</em>, 2023, DOI: 10.1080/10437797.2023.2213288), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Preparing Allied Health Students to End Homelessness, Interprofessional Supermodularity, and ED Diversion</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>interprofessional_screening_referral_supermodularity</code> (interprofessional screening referral supermodularity) establishes <code>(s + ds) · (l + dl) − s · l = s · dl + l · ds + ds · dl ∧ s · dl + l · ds &lt; (s + ds) · (l + dl) − s · l</code>; (2) <code>stigma_reduction_care_engagement_gain</code> shows that for scale <code>N &gt; 0</code>, increasing <code>b1</code> to <code>b0</code> (<code>b1 &lt; b0</code>) reduces residual burden <code>N(1 − b1)</code> by <code>N(b0 − b1) &gt; 0</code>; (3) <code>ed_diversion_net_savings_threshold</code> (ed diversion net savings threshold) establishes <code>0 &lt; (r0 − r1) · cE − cT ↔ cT &lt; (r0 − r1) · cE</code>; (4) <code>training_cohort_competency_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; S i · c0 i) &lt; finSum (fun i =&gt; S i · c1 i)</code>). A concrete exact-rational witness <code>allied_health_homelessness_witness</code> over <code>RatQ</code> verifies <code>s = 2/5, ds = 3/10, l = 1/2, dl = 1/5</code> satisfying <code>(s + ds)·(l + dl) − s·l = 29/100 ∧ s·dl + l·ds &lt; (s + ds)·(l + dl) − s·l</code>.</p><p>All proofs are machine-checked in <code>AlliedHealthHomelessnessEdResolution.lean</code> (1,168 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20168-allied-health-homelessness-ed-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "social-work",
     "interprofessional-education",
     "hlth-20168"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1080/10437797.2023.2213288",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
